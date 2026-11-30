@@ -84,7 +84,7 @@ function App() {
           <a href="#approach" onClick={closeMenu}>Our point of view</a>
           <a href="#brands" onClick={closeMenu}>Food brands</a>
           <a href="#team" onClick={closeMenu}>The team</a>
-          <a href="/present">Co-founder deck</a>
+          {/* <a href="/present">Co-founder deck</a> */}
           <a className="nav-cta" href="#contact" onClick={closeMenu}>
             Get in touch <ArrowIcon diagonal />
           </a>
