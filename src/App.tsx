@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import Presentation from './Presentation'
 import './App.css'
 
 const ArrowIcon = ({ diagonal = false }: { diagonal?: boolean }) => (
@@ -46,6 +47,10 @@ function App() {
     return () => observer.disconnect()
   }, [])
 
+  if (window.location.pathname.replace(/\/+$/, '') === '/present') {
+    return <Presentation />
+  }
+
   return (
     <div className="site-shell">
       <div className="announcement-bar">
@@ -79,6 +84,7 @@ function App() {
           <a href="#approach" onClick={closeMenu}>Our point of view</a>
           <a href="#brands" onClick={closeMenu}>Food brands</a>
           <a href="#team" onClick={closeMenu}>The team</a>
+          <a href="/present">Co-founder deck</a>
           <a className="nav-cta" href="#contact" onClick={closeMenu}>
             Get in touch <ArrowIcon diagonal />
           </a>
