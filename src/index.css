@@ -1,0 +1,64 @@
+:root {
+  --paper: #ffffff;
+  --forest: #202124;
+  --tomato: #ed1c2a;
+  --tomato-dark: #c71320;
+  --saffron: #ffe4e6;
+  --ink-soft: #55565a;
+  --line: #e5e5e7;
+  --sans: 'DM Sans', 'Avenir Next', Avenir, sans-serif;
+  --serif: 'DM Sans', 'Avenir Next', Avenir, sans-serif;
+
+  color: var(--forest);
+  background: var(--paper);
+  font-family: var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+body,
+button,
+a {
+  font-family: var(--sans);
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--tomato);
+  outline-offset: 4px;
+}
+
+::selection {
+  background: var(--tomato);
+  color: #ffffff;
+}
+
+#root {
+  min-height: 100vh;
+}
